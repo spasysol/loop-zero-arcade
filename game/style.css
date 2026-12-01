@@ -1,0 +1,94 @@
+/* LOOP//ZERO — page chrome: dark arcade cabinet frame, responsive canvas, touch controls. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02020a;
+  min-height: 100%;
+  font-family: "Cascadia Mono", "SF Mono", Menlo, Consolas, monospace;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#stage {
+  position: relative;
+  width: min(960px, 100vw);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #050510;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#muteBtn {
+  position: absolute;
+  top: 10px;
+  right: 170px; /* sits in the gap between the centred score and the level number */
+  z-index: 5;
+  background: rgba(11, 16, 38, 0.85);
+  color: #e2e8f0;
+  border: 1px solid #38bdf8;
+  border-radius: 6px;
+  font: bold 12px "Cascadia Mono", Menlo, Consolas, monospace;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+#muteBtn:hover { background: rgba(56, 189, 248, 0.25); }
+
+/* Touch controls: hidden on desktop, shown on coarse pointers. */
+#joystick, #actBtn { display: none; }
+
+@media (pointer: coarse) {
+  #joystick {
+    display: block;
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 2px solid rgba(34, 211, 238, 0.6);
+    background: rgba(11, 16, 38, 0.5);
+    z-index: 5;
+    touch-action: none;
+  }
+
+  #joyKnob {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 48px;
+    height: 48px;
+    margin: -24px 0 0 -24px;
+    border-radius: 50%;
+    background: rgba(34, 211, 238, 0.8);
+  }
+
+  #actBtn {
+    display: block;
+    position: absolute;
+    right: 18px;
+    bottom: 36px;
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    border: 2px solid rgba(244, 114, 182, 0.8);
+    background: rgba(11, 16, 38, 0.6);
+    color: #f472b6;
+    font: bold 14px "Cascadia Mono", Menlo, Consolas, monospace;
+    z-index: 5;
+    touch-action: none;
+  }
+}
