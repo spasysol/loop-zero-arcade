@@ -1,8 +1,9 @@
 # LOOP//ZERO — 12 levels • 20-second loops • 3 enemy types • paradox system
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-best--arcade--game-22d3ee)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/spasysol/loop-zero-arcade/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/spasysol/loop-zero-arcade/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 ![license MIT](https://img.shields.io/badge/license-MIT-green)
-![zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)
 
 **Bounty:** [Make the best arcade game — best-arcade-game-20261201-2000](https://make.fun/bounty/best-arcade-game-20261201-2000) ($100, free entry)
 
